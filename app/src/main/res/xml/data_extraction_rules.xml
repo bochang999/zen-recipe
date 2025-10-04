@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Include recipes in cloud backup -->
+        <include domain="database" path="recipe_database" />
+    </cloud-backup>
+    <device-transfer>
+        <!-- Include user data during device transfer -->
+        <include domain="database" path="recipe_database" />
+        <include domain="sharedpref" path="user_preferences" />
+    </device-transfer>
+</data-extraction-rules>

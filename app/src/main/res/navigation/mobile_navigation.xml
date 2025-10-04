@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_recipes">
+
+    <fragment
+        android:id="@+id/navigation_recipes"
+        android:name="com.zenrecipe.app.ui.recipes.RecipeListFragment"
+        android:label="@string/nav_recipes"
+        tools:layout="@layout/fragment_recipe_list">
+        
+        <action
+            android:id="@+id/action_recipes_to_detail"
+            app:destination="@id/navigation_recipe_detail" />
+        
+        <action
+            android:id="@+id/action_recipes_to_add"
+            app:destination="@id/navigation_add_recipe" />
+            
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_favorites"
+        android:name="com.zenrecipe.app.ui.favorites.FavoritesFragment"
+        android:label="@string/nav_favorites"
+        tools:layout="@layout/fragment_favorites" />
+
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.zenrecipe.app.ui.settings.SettingsFragment"
+        android:label="@string/nav_settings"
+        tools:layout="@layout/fragment_settings" />
+        
+    <fragment
+        android:id="@+id/navigation_recipe_detail"
+        android:name="com.zenrecipe.app.ui.detail.RecipeDetailFragment"
+        android:label="レシピ詳細"
+        tools:layout="@layout/fragment_recipe_detail">
+        
+        <argument
+            android:name="recipeId"
+            app:argType="long"
+            android:defaultValue="0L" />
+            
+        <action
+            android:id="@+id/action_detail_to_edit"
+            app:destination="@id/navigation_edit_recipe" />
+            
+    </fragment>
+    
+    <fragment
+        android:id="@+id/navigation_add_recipe"
+        android:name="com.zenrecipe.app.ui.add.AddRecipeFragment"
+        android:label="レシピ追加"
+        tools:layout="@layout/fragment_add_recipe" />
+        
+    <fragment
+        android:id="@+id/navigation_edit_recipe"
+        android:name="com.zenrecipe.app.ui.edit.EditRecipeFragment"
+        android:label="レシピ編集"
+        tools:layout="@layout/fragment_edit_recipe">
+        
+        <argument
+            android:name="recipeId"
+            app:argType="long"
+            android:defaultValue="0L" />
+            
+    </fragment>
+
+</navigation>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zen Recipe</string>
+    
+    <!-- Main Navigation -->
+    <string name="nav_recipes">レシピ</string>
+    <string name="nav_favorites">お気に入り</string>
+    <string name="nav_settings">設定</string>
+    
+    <!-- Recipe List -->
+    <string name="search_recipes">レシピを検索...</string>
+    <string name="no_recipes_found">レシピが見つかりません</string>
+    <string name="add_recipe">レシピを追加</string>
+    
+    <!-- Recipe Detail -->
+    <string name="servings">人分</string>
+    <string name="cook_time">調理時間</string>
+    <string name="ingredients">材料</string>
+    <string name="instructions">作り方</string>
+    <string name="edit_recipe">編集</string>
+    <string name="delete_recipe">削除</string>
+    <string name="share_recipe">共有</string>
+    
+    <!-- Recipe Form -->
+    <string name="recipe_name">レシピ名</string>
+    <string name="recipe_name_hint">美味しいレシピの名前を入力</string>
+    <string name="servings_hint">何人分</string>
+    <string name="cook_time_hint">例: 30分</string>
+    <string name="ingredient_name">材料名</string>
+    <string name="ingredient_amount">分量</string>
+    <string name="ingredient_unit">単位</string>
+    <string name="add_ingredient">材料を追加</string>
+    <string name="instruction_step">手順 %d</string>
+    <string name="add_instruction">手順を追加</string>
+    <string name="save_recipe">保存</string>
+    <string name="cancel">キャンセル</string>
+    
+    <!-- Settings -->
+    <string name="export_data">データをエクスポート</string>
+    <string name="import_data">データをインポート</string>
+    <string name="about">Zen Recipeについて</string>
+    
+    <!-- Messages -->
+    <string name="recipe_saved">レシピが保存されました</string>
+    <string name="recipe_deleted">レシピが削除されました</string>
+    <string name="confirm_delete">このレシピを削除しますか？</string>
+    <string name="delete">削除</string>
+    <string name="error_save_recipe">レシピの保存に失敗しました</string>
+    <string name="error_load_recipes">レシピの読み込みに失敗しました</string>
+    
+    <!-- Content Descriptions -->
+    <string name="recipe_image">レシピ画像</string>
+    <string name="add_recipe_fab">レシピ追加ボタン</string>
+    <string name="search_icon">検索アイコン</string>
+    <string name="menu_icon">メニューアイコン</string>
+</resources>
